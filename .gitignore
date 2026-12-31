@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+data/*
+!data/.gitkeep
+*.sqlite3*
+*.db
+*.log
+.DS_Store

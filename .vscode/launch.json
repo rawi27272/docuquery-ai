@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"DocuQuery — embedded dashboard","type":"debugpy","request":"launch","module":"streamlit","args":["run","app.py"],"console":"integratedTerminal","env":{"DOC_RETRIEVAL":"lite","DOC_QA":"extractive","DOC_API_URL":""}},
+    {"name":"DocuQuery — FastAPI (full AI)","type":"debugpy","request":"launch","module":"uvicorn","args":["docuquery.api:app","--host","127.0.0.1","--port","8000"],"console":"integratedTerminal","env":{"DOC_RETRIEVAL":"semantic","DOC_QA":"hf"}},
+    {"name":"DocuQuery — Streamlit via FastAPI","type":"debugpy","request":"launch","module":"streamlit","args":["run","app.py"],"console":"integratedTerminal","env":{"DOC_API_URL":"http://127.0.0.1:8000"}}
+  ]
+}

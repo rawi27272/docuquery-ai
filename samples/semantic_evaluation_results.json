@@ -1,0 +1,110 @@
+{
+  "cases": 10,
+  "recall@3": 1.0,
+  "mrr@3": 0.95,
+  "answer_contains_expected": 0.9,
+  "mean_latency_ms": 1379,
+  "note": "Small synthetic demonstration only; answer containment is not Exact Match or token F1.",
+  "results": [
+    {
+      "question": "What is the project proposal submission deadline?",
+      "expected_page": 1,
+      "rank": 1,
+      "answer": "10 February",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 10948
+    },
+    {
+      "question": "Who is the project mentor?",
+      "expected_page": 1,
+      "rank": 1,
+      "answer": "Dr. Ananya Rao",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 282
+    },
+    {
+      "question": "How many peer-reviewed articles are required in the literature review?",
+      "expected_page": 1,
+      "rank": 1,
+      "answer": "at least 15",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 330
+    },
+    {
+      "question": "What is the recommended report length?",
+      "expected_page": 1,
+      "rank": 1,
+      "answer": "40 to 60 pages",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 247
+    },
+    {
+      "question": "What is the minimum evaluation accuracy target?",
+      "expected_page": 2,
+      "rank": 1,
+      "answer": "85 percent",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 238
+    },
+    {
+      "question": "When is the midterm demonstration scheduled?",
+      "expected_page": 2,
+      "rank": 2,
+      "answer": "20 March",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 555
+    },
+    {
+      "question": "How many marks is the final presentation worth?",
+      "expected_page": 2,
+      "rank": 1,
+      "answer": "30",
+      "answer_contains_expected": false,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 361
+    },
+    {
+      "question": "What day is the weekly progress report due?",
+      "expected_page": 2,
+      "rank": 1,
+      "answer": "Friday",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 312
+    },
+    {
+      "question": "What is the minimum number of labelled records in the research dataset?",
+      "expected_page": 3,
+      "rank": 1,
+      "answer": "1,000",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 284
+    },
+    {
+      "question": "What is the recommended train-test split?",
+      "expected_page": 3,
+      "rank": 1,
+      "answer": "80:20",
+      "answer_contains_expected": true,
+      "engine": "MiniLM + FAISS (hybrid)",
+      "answer_mode": "Hugging Face extractive QA",
+      "latency_ms": 237
+    }
+  ]
+}

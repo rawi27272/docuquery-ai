@@ -1,0 +1,9 @@
+{
+  "version":"2.0.0",
+  "tasks":[
+    {"label":"Start DocuQuery (setup + lite)","type":"shell","command":".\\START_HERE.bat","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]},
+    {"label":"Install full AI models","type":"shell","command":".\\setup_full_ai_windows.bat","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]},
+    {"label":"Start DocuQuery (full AI)","type":"shell","command":".\\run_full_ai_windows.bat","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]},
+    {"label":"Run tests","type":"shell","command":".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v","options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]}
+  ]
+}

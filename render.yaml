@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: docuquery-ai-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn docuquery.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DOC_RETRIEVAL
+        value: lite
+      - key: DOC_QA
+        value: extractive
+      - key: DOC_DB_PATH
+        value: /tmp/docuquery/workspace.sqlite3
